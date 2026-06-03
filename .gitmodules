@@ -1,0 +1,9 @@
+[submodule "Kinara"]
+	path = Kinara
+	url = https://github.com/HrithvikM23/Kinara.git
+[submodule "phantom-multicam"]
+	path = phantom-multicam
+	url = https://github.com/chiragyrgowda-blip/phantom-multicam.git
+[submodule "kinara-conect"]
+	path = kinara-conect
+	url = https://github.com/chiragyrgowda-blip/kinara-conect.git
